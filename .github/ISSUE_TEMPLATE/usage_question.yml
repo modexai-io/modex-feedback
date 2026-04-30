@@ -1,0 +1,45 @@
+name: Usage question
+description: Ask a question about using Modex or related Modelica workflows.
+title: "[Question]: "
+labels:
+  - type:question
+body:
+  - type: dropdown
+    id: product-area
+    attributes:
+      label: Product area
+      options:
+        - Modex VS Code Extension
+        - Modex Desktop App
+        - Modex Web App
+        - OpenModelica / OMC setup
+        - Modelica knowledge base
+        - Agent skills / MCP integration
+        - Documentation
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: Question
+      description: What are you trying to do?
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: Include product version, OS, relevant settings, screenshots, model snippets, or links if useful.
+  - type: input
+    id: os
+    attributes:
+      label: Operating system, if relevant
+  - type: input
+    id: modex-version
+    attributes:
+      label: Modex extension or app version, if relevant
+  - type: input
+    id: omc-version
+    attributes:
+      label: OpenModelica / OMC version, if relevant

@@ -1,0 +1,45 @@
+name: Feature request
+description: Suggest an improvement or new capability for Modex.
+title: "[Feature]: "
+labels:
+  - type:feature
+body:
+  - type: dropdown
+    id: product-area
+    attributes:
+      label: Product area
+      options:
+        - Modex VS Code Extension
+        - Modex Desktop App
+        - Modex Web App
+        - OpenModelica / OMC setup
+        - Modelica knowledge base
+        - Agent skills / MCP integration
+        - Documentation
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or workflow
+      description: What problem would this feature solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Describe the feature or behavior you would like to see.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: What workarounds or other approaches have you tried?
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Add examples, screenshots, links, or related workflows.

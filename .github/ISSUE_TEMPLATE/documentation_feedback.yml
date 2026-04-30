@@ -1,0 +1,40 @@
+name: Documentation feedback
+description: Report missing, unclear, or incorrect Modex documentation.
+title: "[Docs]: "
+labels:
+  - type:docs
+body:
+  - type: dropdown
+    id: product-area
+    attributes:
+      label: Product area
+      options:
+        - Modex VS Code Extension
+        - Modex Desktop App
+        - Modex Web App
+        - OpenModelica / OMC setup
+        - Modelica knowledge base
+        - Agent skills / MCP integration
+        - Documentation
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: Page or topic
+      description: Link to the page or name the documentation topic.
+    validations:
+      required: true
+  - type: textarea
+    id: feedback
+    attributes:
+      label: Feedback
+      description: What is missing, unclear, outdated, or incorrect?
+    validations:
+      required: true
+  - type: textarea
+    id: suggested-change
+    attributes:
+      label: Suggested change
+      description: If you know what the docs should say, describe it here.
